@@ -1,0 +1,180 @@
+{
+  "langchain": [
+    "458681507",
+    "455665338",
+    "455668448",
+    "455731375",
+    "458690245"
+  ],
+  "llamaindex": [
+    "373275597",
+    "393113822",
+    "344328533",
+    "322798710",
+    "444810597"
+  ],
+  "crewai": [
+    "443366386",
+    "451720748",
+    "450266811",
+    "450869458",
+    "456285942"
+  ],
+  "ag2": [
+    "440907708",
+    "433731559",
+    "451894190",
+    "454652891",
+    "446201146"
+  ],
+  "n8n": [
+    "459077598",
+    "460322923",
+    "460322224",
+    "460322893",
+    "460322259"
+  ],
+  "haystack": [
+    "419953095",
+    "432491955",
+    "440341143",
+    "431718338",
+    "439116501"
+  ],
+  "semantic-kernel": [
+    "426752877",
+    "435047055",
+    "404704521",
+    "404939044",
+    "437225259"
+  ],
+  "claude-code": [
+    "455828330",
+    "453086311",
+    "450696184",
+    "451777787",
+    "457391405"
+  ],
+  "cursor": [
+    "Voice Chat with Agents",
+    "#How it works",
+    "#Powered by Grok Voice",
+    "#Talk while the agent works",
+    "#Start a call",
+    "#Controls and guardrails",
+    "Build Live Apps in Cursor",
+    "#Voice chat and dictation"
+  ],
+  "aider": [
+    "222180237",
+    "212339053",
+    "217725361",
+    "238790002",
+    "228491827"
+  ],
+  "continue": [
+    "341701602",
+    "339687797",
+    "339666141",
+    "341701613",
+    "339674334"
+  ],
+  "openai-codex": [
+    "460863367",
+    "457526170",
+    "458959521",
+    "459939360",
+    "458562362"
+  ],
+  "openhands": [
+    "455614072",
+    "456525022",
+    "453064099",
+    "458208310",
+    "450264076"
+  ],
+  "mcp-servers": [
+    "427174165",
+    "434467908",
+    "441328962",
+    "449741113",
+    "460408533"
+  ],
+  "mcp-spec": [
+    "331515066",
+    "361238863",
+    "265270383",
+    "226276011",
+    "262635836"
+  ],
+  "openai-release-notes": [
+    "https://openai.com/products/release-notes#CL-20261110-APIP-578",
+    "https://openai.com/products/release-notes#CL-20261112-CHAT-580",
+    "https://openai.com/products/release-notes#CL-20261116-APIP-583",
+    "https://openai.com/products/release-notes#CL-20261113-CHAT-581",
+    "https://openai.com/products/release-notes#CL-20261116-CHAT-585",
+    "https://openai.com/products/release-notes#CL-20261112-CODE-586",
+    "https://openai.com/products/release-notes#CL-20261110-CHAT-576",
+    "https://openai.com/products/release-notes#CL-20261110-CHAT-577",
+    "https://openai.com/products/release-notes#CL-20261116-CHAT-584",
+    "https://openai.com/products/release-notes#CL-20261117-APIP-590"
+  ],
+  "openai-news": [
+    "https://openai.com/index/combatting-adversarial-distillation",
+    "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://openai.com/business/customer-stories/intentful-dots",
+    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "https://openai.com/index/perplexity-and-intelligence",
+    "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "https://openai.com/index/introducing-shirudo",
+    "https://openai.com/business/customer-stories/ifood",
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  ],
+  "anthropic-news": [
+    "Investing in the public benefit",
+    "AnnouncementsSep 22, 2026Introducing Claude Opus 5.5Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+    "Early progress on accelerating drug development with Claude",
+    "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "AnnouncementsOct 7, 2026Introducing Claude Haiku 5.5Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+    "Anthropic files S-1 with the SEC for proposed initial public offering",
+    "Introducing Claude Opus 5.5",
+    "Introducing Claude Haiku 5.5"
+  ],
+  "google-deepmind": [
+    "https://deepmind.google/blog/introducing-alphaproof-code/",
+    "https://deepmind.google/blog/genie-4-is-now-available/",
+    "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+    "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+    "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+  ],
+  "mistral": [
+    "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/",
+    "https://mistral.ai/news/hallo-deutschland/",
+    "https://mistral.ai/news/mistral-large-4-oss/",
+    "https://mistral.ai/news/legacy-code-modernization/",
+    "https://mistral.ai/news/mistral-x-mozilla/",
+    "https://mistral.ai/news/mistral-large-4/",
+    "https://mistral.ai/news/voxtral-3/",
+    "https://mistral.ai/news/build-with-studio/",
+    "https://mistral.ai/news/mistral-x-cloudera/",
+    "https://mistral.ai/news/timestral/"
+  ],
+  "huggingface": [
+    "https://huggingface.co/blog/inkling2mini",
+    "https://huggingface.co/blog/harness-adapters-at-scale",
+    "https://huggingface.co/blog/video-trainium3",
+    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "https://huggingface.co/blog/agentic-evals",
+    "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "https://huggingface.co/blog/training-swarms",
+    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
+  ]
+}

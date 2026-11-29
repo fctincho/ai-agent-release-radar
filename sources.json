@@ -1,0 +1,31 @@
+{
+  "agent_frameworks": [
+    {"id": "langchain", "name": "LangChain", "type": "github_releases", "repo": "langchain-ai/langchain", "url": "https://github.com/langchain-ai/langchain/releases"},
+    {"id": "llamaindex", "name": "LlamaIndex", "type": "github_releases", "repo": "run-llama/llama_index", "url": "https://github.com/run-llama/llama_index/releases"},
+    {"id": "crewai", "name": "CrewAI", "type": "github_releases", "repo": "crewAIInc/crewAI", "url": "https://github.com/crewAIInc/crewAI/releases"},
+    {"id": "ag2", "name": "AutoGen / AG2", "type": "github_releases", "repo": "ag2ai/ag2", "url": "https://github.com/ag2ai/ag2/releases"},
+    {"id": "n8n", "name": "n8n", "type": "github_releases", "repo": "n8n-io/n8n", "url": "https://github.com/n8n-io/n8n/releases"},
+    {"id": "haystack", "name": "Haystack", "type": "github_releases", "repo": "deepset-ai/haystack", "url": "https://github.com/deepset-ai/haystack/releases"},
+    {"id": "semantic-kernel", "name": "Semantic Kernel", "type": "github_releases", "repo": "microsoft/semantic-kernel", "url": "https://github.com/microsoft/semantic-kernel/releases"}
+  ],
+  "agentic_coding_tools": [
+    {"id": "claude-code", "name": "Claude Code", "type": "github_releases", "repo": "anthropics/claude-code", "url": "https://github.com/anthropics/claude-code/releases"},
+    {"id": "cursor", "name": "Cursor", "type": "scrape", "url": "https://cursor.com/changelog"},
+    {"id": "aider", "name": "Aider", "type": "github_releases", "repo": "Aider-AI/aider", "url": "https://github.com/Aider-AI/aider/releases"},
+    {"id": "continue", "name": "Continue", "type": "github_releases", "repo": "continuedev/continue", "url": "https://github.com/continuedev/continue/releases"},
+    {"id": "openai-codex", "name": "OpenAI Codex CLI", "type": "github_releases", "repo": "openai/codex", "url": "https://github.com/openai/codex/releases"},
+    {"id": "openhands", "name": "OpenHands (agentic dev)", "type": "github_releases", "repo": "All-Hands-AI/OpenHands", "url": "https://github.com/All-Hands-AI/OpenHands/releases"}
+  ],
+  "mcp_ecosystem": [
+    {"id": "mcp-servers", "name": "MCP Servers (reference)", "type": "github_releases", "repo": "modelcontextprotocol/servers", "url": "https://github.com/modelcontextprotocol/servers/releases"},
+    {"id": "mcp-spec", "name": "MCP Specification", "type": "github_releases", "repo": "modelcontextprotocol/modelcontextprotocol", "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases"}
+  ],
+  "model_apis": [
+    {"id": "openai-release-notes", "name": "OpenAI (release notes)", "type": "rss", "url": "https://openai.com/products/release-notes/rss.xml"},
+    {"id": "openai-news", "name": "OpenAI (news)", "type": "rss", "url": "https://openai.com/news/rss.xml"},
+    {"id": "anthropic-news", "name": "Anthropic", "type": "scrape", "url": "https://www.anthropic.com/news"},
+    {"id": "google-deepmind", "name": "Google DeepMind", "type": "rss", "url": "https://deepmind.google/blog/rss.xml"},
+    {"id": "mistral", "name": "Mistral AI", "type": "rss", "url": "https://mistral.ai/news/rss"},
+    {"id": "huggingface", "name": "Hugging Face", "type": "rss", "url": "https://huggingface.co/blog/feed.xml"}
+  ]
+}
