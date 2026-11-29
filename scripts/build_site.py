@@ -14,7 +14,8 @@ import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_PATH = os.path.join(ROOT, "sources.json")
 RELEASES_PATH = os.path.join(ROOT, "data", "releases.json")
-SITE_PATH = os.path.join(ROOT, "site", "index.html")
+LATEST_PATH = os.path.join(ROOT, "data", "latest.json")
+SITE_PATH = os.path.join(ROOT, "docs", "index.html")
 
 CATEGORY_LABELS = {
     "agent_frameworks": "Agent Frameworks",
@@ -47,7 +48,11 @@ def esc(s):
 def render():
     sources = load_json(SOURCES_PATH, {})
     releases = load_json(RELEASES_PATH, [])
-    latest = latest_per_source(releases)
+    latest_releases = latest_per_source(releases)
+    latest_snapshot = load_json(LATEST_PATH, {})
+    # prefer a curated "new release" entry if we have one, else fall back
+    # to the latest-known snapshot (always present once fetch.py has run)
+    latest = {**latest_snapshot, **latest_releases}
 
     cards_html = []
     for category, src_list in sources.items():

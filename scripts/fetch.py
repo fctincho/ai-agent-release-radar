@@ -24,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_PATH = os.path.join(ROOT, "sources.json")
 STATE_PATH = os.path.join(ROOT, "data", "state.json")
 RELEASES_PATH = os.path.join(ROOT, "data", "releases.json")
+LATEST_PATH = os.path.join(ROOT, "data", "latest.json")
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AgentReleaseRadar/1.0)"}
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")  # optional, raises rate limit
@@ -134,6 +135,7 @@ def main():
     sources = load_json(SOURCES_PATH, {})
     state = load_json(STATE_PATH, {})
     releases = load_json(RELEASES_PATH, [])
+    latest_snapshot = load_json(LATEST_PATH, {})
 
     new_items_total = []
 
@@ -156,6 +158,13 @@ def main():
             all_ids = list({it["item_id"] for it in items} | seen_ids)
             state[src["id"]] = all_ids[-50:]
 
+            # always refresh the "latest known" snapshot used by the
+            # directory cards, regardless of new-vs-seen status
+            if items:
+                snap = dict(items[0])
+                snap["category"] = category
+                latest_snapshot[src["id"]] = snap
+
             if seed_mode:
                 continue  # don't add to releases.json on first run
 
@@ -166,6 +175,7 @@ def main():
                 new_items_total.append(it)
 
     save_json(STATE_PATH, state)
+    save_json(LATEST_PATH, latest_snapshot)
 
     if new_items_total:
         releases = new_items_total + releases  # newest first

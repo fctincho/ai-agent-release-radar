@@ -1,0 +1,212 @@
+{
+  "langchain": {
+    "source_id": "langchain",
+    "source_name": "LangChain",
+    "item_id": "458690245",
+    "title": "langchain-core==1.8.5",
+    "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
+    "published": "2026-11-25T21:52:39Z",
+    "raw_summary": "Changes since langchain-core==1.8.4\n\nrelease(core): 1.8.5 (#42103)\nfix(core): reuse provider message id on later stream chunks (#42050)\ndocs(core): clarify v3 runtime warning behavior (#42040)\ndocs(core): clarify supported streaming event APIs (#42038)\nrelease(standard-tests): 1.2.0 (#41996)\nrelease(text-splitters): 1.2.0 (#41998)\nchore(deps): bump mistune from 3.3.3 to 3.3.4 in /libs/core (#41968)",
+    "category": "agent_frameworks"
+  },
+  "llamaindex": {
+    "source_id": "llamaindex",
+    "source_name": "LlamaIndex",
+    "item_id": "444810597",
+    "title": "v0.14.26",
+    "link": "https://github.com/run-llama/llama_index/releases/tag/v0.14.26",
+    "published": "2026-11-13T22:38:15Z",
+    "raw_summary": "# Release Notes\n\n## [2026-11-13]\n\n### llama-index-agent-agentmesh [0.3.0]\n\n- Python security relock: all integration uv.lock files (lock files only, no Python floor changes) ([#24039](https://github.com/run-llama/llama_index/pull/24039))\n- BREAKING: raise requires-python for security fixes across integrations (stacked on #24039) ([#24040](https://github.com/run-llama/llama_index/pull/24040))\n\n### llama-index-callbacks-argilla [0.6.0]\n\n- Python security relock: all integration uv.lock files (lock files only, no Python floor changes) ([#24039](https://github.com/run-llama/llama_index/pull/24039))\n- BREAKING: raise requires-python for security fixes across integrations (stacked on #24039) ([#24040](https://github.com/run-llama/llama_index/pull/24040))\n\n### llama-index-callbacks-arize-phoenix [0.8.0]\n\n- Python security relock: all integration uv.lock files (lock files only, no Python floor changes) ([#24039](https://github.com/run-llama/llama_index/pull/24039))\n- BREAKING: raise requires-python for security fixes across integrations (stacked on #24039) ([#24040](https://github.com/run-llama/llama_index/pull/24040))\n\n### llama-index-callbacks-honeyhive [0.6.0]\n\n- Python security relock: all integration uv.lock files (lock files only, no Python floor changes) ([#24039](https://github.com/run-llama/llama_index/pull/24039))\n- BREAKING: raise requires-python for security fixes across integrations (stacked on #24039) ([#24040](https://github.com/run-llama/llama_index/pull/24040))\n\n### ",
+    "category": "agent_frameworks"
+  },
+  "crewai": {
+    "source_id": "crewai",
+    "source_name": "CrewAI",
+    "item_id": "456285942",
+    "title": "1.15.45",
+    "link": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.45",
+    "published": "2026-11-24T03:54:54Z",
+    "raw_summary": "## What's Changed\n\n### Features\n- Add ability to save HTML or markdown output as a PDF artifact.\n\n### Bug Fixes\n- Fix dependency issue by bumping e2b for Python >=3.11 to pull patched wcmatch.\n- Wrap file-like inputs in `normalize_input_files`.\n- Reject negative checkpoint prune retention counts.\n- Report MongoDB tool's real environment variables.\n- Enable Bedrock S3 uploads with `prefer_upload`.\n- Validate foreign models against the target schema.\n- Preserve narrow dimensions when resizing images.\n- Reject empty credentials and use constant-time comparison in server authentication.\n- Make `HyperbrowserLoadTool` parameters optional in its schema.\n- Keep fields with explicit non-null defaults as non-nullable.\n- Maintain a streamed Azure delta when its chunk also carries usage.\n- Reject non-positive text chunk sizes.\n- Drop credentials on cross-origin redirects.\n- Stop chunking once a chunk reaches the end of the text.\n- Serialize enums by value in `CrewJSONEncoder`.\n- Never cache `save_artifact` tool results.\n- Set `from_cache` on the native tool finished event.\n\n### Documentation\n- Document that anthropic file blocks carry no cache control.\n\n## Contributors\n\n@Ayushraj06-bit, @Kelvin-Waititu, @Kiko0301, @MaiAditya, @SDLSY, @Sakura-798, @Vidit-Ostwal, @YeChenglin8888, @gabemilani, @houyunsun, @jjhong011001, @joaomdmoura, @kushagra0526, @lkuko, @nazek52, @nurlanmnn",
+    "category": "agent_frameworks"
+  },
+  "ag2": {
+    "source_id": "ag2",
+    "source_name": "AutoGen / AG2",
+    "item_id": "454652891",
+    "title": "v1.3.4",
+    "link": "https://github.com/ag2ai/ag2/releases/tag/v1.3.4",
+    "published": "2026-11-22T18:21:56Z",
+    "raw_summary": "## What's Changed\r\n* fix(knowledge): stop polling callbacks after subscription close by @cw-jlu in https://github.com/ag2ai/ag2/pull/3643\r\n* fix(network): evaluate turn_within expectations on workflow and discussion channels by @LykenL in https://github.com/ag2ai/ag2/pull/3703\r\n* fix(acp): make ACPConfig a ModelConfig by @vvlrff in https://github.com/ag2ai/ag2/pull/3710\r\n* chore: bump version to 1.3.4 by @vvlrff in https://github.com/ag2ai/ag2/pull/3712\r\n* docs(tools): stop pairing interpreters with ignore in shell examples by @vvlrff in https://github.com/ag2ai/ag2/pull/3711\r\n\r\n## New Contributors\r\n* @cw-jlu made their first contribution in https://github.com/ag2ai/ag2/pull/3643\r\n* @LykenL made their first contribution in https://github.com/ag2ai/ag2/pull/3703\r\n\r\n**Full Changelog**: https://github.com/ag2ai/ag2/compare/v1.3.3...v1.3.4",
+    "category": "agent_frameworks"
+  },
+  "n8n": {
+    "source_id": "n8n",
+    "source_name": "n8n",
+    "item_id": "460322923",
+    "title": "stable",
+    "link": "https://github.com/n8n-io/n8n/releases/tag/stable",
+    "published": "2026-11-27T08:18:27Z",
+    "raw_summary": "## [2.49.8](https://github.com/n8n-io/n8n/compare/n8n@2.49.7...n8n@2.49.8) (2026-11-27)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/45445?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/45445?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F45445&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"><img alt=\"Turn on auto-fix\" src=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"></picture></a>\n<!-- End of auto-generated description by cubic. -->\n\n",
+    "category": "agent_frameworks"
+  },
+  "haystack": {
+    "source_id": "haystack",
+    "source_name": "Haystack",
+    "item_id": "440341143",
+    "title": "v3.5.0",
+    "link": "https://github.com/deepset-ai/haystack/releases/tag/v3.5.0",
+    "published": "2026-11-10T12:34:55Z",
+    "raw_summary": "## ⭐️ Highlights\n\n### 🧭 Classify and Route with the OpenAI Decisions API\nThree new components use the OpenAI Decisions API to choose how to handle your data without instructions. [`OpenAIDecisionsTextRouter`](https://docs.haystack.deepset.ai/docs/openaidecisionstextrouter) sends text to a named output per label, [`OpenAIDecisionsImageRouter`](https://docs.haystack.deepset.ai/docs/openaidecisionsimagerouter) does the same for images and can send low-confidence decisions to a fallback branch, and [`OpenAIDecisionsDocumentClassifier`](https://docs.haystack.deepset.ai/docs/openaidecisionsdocumentclassifier) answers choice, score, and yes/no questions about documents and stores the answers in their metadata.\n\n```python\nfrom haystack.components.routers import OpenAIDecisionsTextRouter\n\nrouter = OpenAIDecisionsTextRouter(\n    labels={\n        \"billing\": \"Payments, invoices, refunds and charges\",\n        \"technical\": \"Bugs, crashes and errors in the product\",\n    },\n    instructions=\"Which team should handle this support request?\",\n    min_confidence=0.6,\n)\n\nprint(router.run(text=\"I was charged twice for my subscription.\"))\n# >> {'billing': 'I was charged twice for my subscription.'}\n```\n\n### 🧱 Structured Output for Agents\nThe new [`StructuredOutputHook`](https://docs.haystack.deepset.ai/docs/structured-output) validates the Agent's final reply against a Pydantic model or JSON schema and returns it as a dict in `result[\"structured_output\"]`. If the reply doesn't validate, the hook se",
+    "category": "agent_frameworks"
+  },
+  "semantic-kernel": {
+    "source_id": "semantic-kernel",
+    "source_name": "Semantic Kernel",
+    "item_id": "437225259",
+    "title": "dotnet-1.82.0",
+    "link": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.82.0",
+    "published": "2026-11-07T01:00:07Z",
+    "raw_summary": "\n\n## Changes:\n\n* df1cb33d0d32699c8d6a2e5b3ea7e5f8990d86d5 .Net: Bump package version to 1.82.0 (#14721)\n* d08a482fab9c6980fa50de5eee79895ba702069d Python: Prepare 1.47.0 release and consolidate dependency updates (#14720) [ #14708, #14596, #14597, #14598, #14599, #14600, #14627 ]\n* 28c0d60222b128efc5a41d825ea74e8836231e9c .Net: Harden structured data mutation boundaries (#14718)\n* 1a3ccd8dda169ddf195e40e39c86082a3232eea4 .Net: Bind validated HTTP addresses to connections (#14719)\n* c36f221e61d7ceb96ab245a3cca25da1dd686565 Python: Fix OracleCollection search with multiple filters (#14541) [ #14539 ]\n* 530f2e88161634c7aa4c8132fff0c8dfd2104343 Python: Use storage_name for hybrid search fields and vector queries (#14684) (#14688)\n* 78f612433829a9bd858e92521c1249d79865bb4f Python: close native generators when stream invocations end (#14701)\n* 703eb5f0fce714a33347fb198a5c36cde634695d Python: Send the NVIDIA nvext setting in extra_body (#14698)\n* e68f977a5c9d18acf02ef9fb8116d46315bcb06f Python: Build an array schema for variadic tuple parameters (#14692)\n* 1ae2a39b9eb01ec2b934360e3041c6a5b11a525e Python: docs(python): fix broken sample links in agents READMEs (#14703)\n<details><summary><b>See More</b></summary>\n\n* cbb8059ad11e78855b707da16d2dee6824bf82fd Python: Drop 3.10 support and expand CI coverage through 3.14 (#14708)\n* 9137b35f34a0313f3408404ac50adb688a30c070 .Net: docs: fix dead links after planner removal and MEVD code migration (#14715) [ #12399, #11028, #12962, #13396 ]\n*",
+    "category": "agent_frameworks"
+  },
+  "claude-code": {
+    "source_id": "claude-code",
+    "source_name": "Claude Code",
+    "item_id": "457391405",
+    "title": "v2.1.332",
+    "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "published": "2026-11-25T01:32:14Z",
+    "raw_summary": "## What's changed\n\n- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n- Added a footer line that stays while a flagged message has your session on a different model, until you pick one with `/model`\n- Added an OpenTelemetry `assistant_response` event for text Claude sends through SendUserMessage or Cowork's message tool, when response logging is on\n- Added a warning in VS Code and Desktop's Code tab when part of a session couldn't be saved, saying how to save it with `/compact`\n- Added a notice in VS Code and Desktop's Code tab when a resumed session's earlier messages weren't loaded, as the terminal already shows\n- Added your Cyber Verification Program access tier to the startup header, beside the model name when your tier applies to that model and you're signed in with a claude.ai account\n- Fixed `claude auth login` reporting `Login successful.` when a claude.ai login could not be saved: it now exits 1 and says what to check, such as a leftover lock file or a full disk\n- Fixed Read, @-mentions and compaction hanging on a named pipe that nothing writes to, such as a `.env` mounted by a locked secrets manager; the read now fails after 20 seconds\n- Fixed",
+    "category": "agentic_coding_tools"
+  },
+  "cursor": {
+    "source_id": "cursor",
+    "source_name": "Cursor",
+    "item_id": "Voice Chat with Agents",
+    "title": "Voice Chat with Agents",
+    "link": "https://cursor.com/changelog/voice-chat",
+    "published": "",
+    "raw_summary": "",
+    "category": "agentic_coding_tools"
+  },
+  "aider": {
+    "source_id": "aider",
+    "source_name": "Aider",
+    "item_id": "238790002",
+    "title": "Aider v0.86.0",
+    "link": "https://github.com/Aider-AI/aider/releases/tag/v0.86.0",
+    "published": "2025-08-09T17:42:19Z",
+    "raw_summary": "- Added support for all GPT-5 models.\r\n- Added support for Grok-4 via `xai/grok-4` and `openrouter/x-ai/grok-4` model names.\r\n- Added support for `gemini/gemini-2.5-flash-lite-preview-06-17` model, by Tamir Zahavi-Brunner.\r\n- `/clear` now prints “All chat history cleared.” so you know it worked, by Zexin Yuan.\r\n- `/undo` output now shows only the first line of each commit message, making it easier to read.\r\n- Added support for `openrouter/moonshotai/kimi-k2` model, by Jack Harrington.\r\n- Display model announcements with no-arg `/model` command.\r\n- Fixed an issue where new settings for an existing model didn't replace the old ones, by Andrew Grigorev.\r\n- Fixed analytics to support the latest PostHog SDK event-capture API.\r\n- Bumped dependencies to pick up latest litellm==1.75.0.\r\n\r\n- Aider wrote 88% of the code in this release.",
+    "category": "agentic_coding_tools"
+  },
+  "continue": {
+    "source_id": "continue",
+    "source_name": "Continue",
+    "item_id": "341701602",
+    "title": "v2.1.0-vscode",
+    "link": "https://github.com/continuedev/continue/releases/tag/v2.1.0-vscode",
+    "published": "2026-06-19T00:24:00Z",
+    "raw_summary": "",
+    "category": "agentic_coding_tools"
+  },
+  "openai-codex": {
+    "source_id": "openai-codex",
+    "source_name": "OpenAI Codex CLI",
+    "item_id": "460863367",
+    "title": "0.174.0-alpha.9",
+    "link": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+    "published": "2026-11-27T16:56:00Z",
+    "raw_summary": "Release 0.174.0-alpha.9\n\n",
+    "category": "agentic_coding_tools"
+  },
+  "openhands": {
+    "source_id": "openhands",
+    "source_name": "OpenHands (agentic dev)",
+    "item_id": "458208310",
+    "title": "v1.46.0",
+    "link": "https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0",
+    "published": "2026-11-25T14:13:07Z",
+    "raw_summary": "## 1.46.0 (2026-11-25)\n\n<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n## What's Changed\n### Features\n* feat(conversation): list and unshare the conversations shared with a team org (OHE-4205) by @hieptl in https://github.com/OpenHands/OpenHands/pull/19954\n* feat: add Feedback button and submission flow by @DevinVinson in https://github.com/OpenHands/OpenHands/pull/19272\n* feat(automations): add a Git Sync switch to keep activation status local (OHE-3927) by @hieptl in https://github.com/OpenHands/OpenHands/pull/19925\n### Maintenance\n* chore: bump agent-server to 1.63.1, automation to 1.35.1, extensions to 0.44.0 by @openhands-release-bot[bot] in https://github.com/OpenHands/OpenHands/pull/20026\n* chore(deps): bump @tanstack/react-virtual from 3.11.3 to 3.14.26 in the tanstack group across 1 directory by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/19864\n* chore(deps-dev): bump electron from 45.3.2 to 45.3.3 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20024\n* chore(deps-dev): bump the eslint group with 2 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20023\n* chore(deps): bump the i18next group with 2 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20022\n* chore: bump agent-server to 1.64.0, automation to 1.35.2, extensions to 0.44.0 by @openhands-release-bot[bot] in https://github.com/OpenHands/OpenHands/pull/20056\n* chore(deps): bump posthog-",
+    "category": "agentic_coding_tools"
+  },
+  "mcp-servers": {
+    "source_id": "mcp-servers",
+    "source_name": "MCP Servers (reference)",
+    "item_id": "460408533",
+    "title": "v2.6.0",
+    "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
+    "published": "2026-11-27T09:51:35Z",
+    "raw_summary": "## Security fixes\n\nv2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade `mcp-server-git` to 2026.11.27,\n`@modelcontextprotocol/server-memory` to 2.2.2 and `mcp-server-fetch` to 2026.11.27; on Windows, also `@modelcontextprotocol/server-filesystem` to 2.4.1.\n\n| Package | Affected | Fixed in |\n| --- | --- | --- |\n| `mcp-server-git` | through 2026.11.18 | 2026.11.27 |\n| `@modelcontextprotocol/server-memory` | 1.0.0 through 2.2.1 | 2.2.2 |\n| `mcp-server-fetch` | 2026.10.10 through 2026.11.18 | 2026.11.27 |\n| `@modelcontextprotocol/server-filesystem` | on Windows, through 2.4.0 | 2.4.1 |\n\n### `mcp-server-git` 2026.11.27\n\n* **Git LFS no longer runs programs that a repository's configuration names.** With Git LFS installed (the official Docker image installs it system-wide), the server kept the LFS filter from the user's own configuration, and Git LFS then read keys from the repository's `.git/config` that name programs (`lfs.extension.<name>.clean` and `.smudge`, `lfs.customtransfer.<name>.path` and `.args`, `lfs.standalonetransferagent`). The read-only `git_status`, and `git_diff_unstaged`, `git_diff`, `git_add`, `git_checkout` and `git_merge`, could run them with the server's privileges. Those keys are now emptied at repository scope, and LFS downloads are turned off (`GIT_LFS_SKIP_SMUDGE=1`) ([GHSA-6663-fm5v-gqm5](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5))\n* **The `--repository`",
+    "category": "mcp_ecosystem"
+  },
+  "mcp-spec": {
+    "source_id": "mcp-spec",
+    "source_name": "MCP Specification",
+    "item_id": "361238863",
+    "title": "2026-07-28",
+    "link": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases/tag/2026-07-28",
+    "published": "2026-07-28T16:47:49Z",
+    "raw_summary": "This release marks the **stable release** of the `2026-07-28` revision of the Model Context Protocol.\n\nThe specification is available on the [official Model Context Protocol website](https://modelcontextprotocol.io/specification/2026-07-28).\n\nFor a detailed overview of changes, see [2026-07-28 changelog](https://modelcontextprotocol.io/specification/2026-07-28/changelog).\n",
+    "category": "mcp_ecosystem"
+  },
+  "openai-release-notes": {
+    "source_id": "openai-release-notes",
+    "source_name": "OpenAI (release notes)",
+    "item_id": "https://openai.com/products/release-notes#CL-20261117-APIP-590",
+    "title": "Discounted background completion windows in the Responses API",
+    "link": "https://openai.com/products/release-notes#CL-20261117-APIP-590",
+    "published": "Tue, 17 Nov 2026 00:00:00 GMT",
+    "raw_summary": "Choose a two-hour or eight-hour background completion window in the Responses API public beta. Model token rates are 30% lower than Standard for the two-hour window and 40% lower for the eight-hour window.",
+    "category": "model_apis"
+  },
+  "openai-news": {
+    "source_id": "openai-news",
+    "source_name": "OpenAI (news)",
+    "item_id": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "published": "Tue, 24 Nov 2026 13:00:00 GMT",
+    "raw_summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "category": "model_apis"
+  },
+  "anthropic-news": {
+    "source_id": "anthropic-news",
+    "source_name": "Anthropic",
+    "item_id": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+    "link": "https://www.anthropic.com/news",
+    "published": "",
+    "raw_summary": "",
+    "category": "model_apis"
+  },
+  "google-deepmind": {
+    "source_id": "google-deepmind",
+    "source_name": "Google DeepMind",
+    "item_id": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "published": "Tue, 24 Nov 2026 13:07:53 +0000",
+    "raw_summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+    "category": "model_apis"
+  },
+  "mistral": {
+    "source_id": "mistral",
+    "source_name": "Mistral AI",
+    "item_id": "https://mistral.ai/news/build-with-studio/",
+    "title": "Le Chonk brings the brains. Studio puts it to work.",
+    "link": "https://mistral.ai/news/build-with-studio/",
+    "published": "Thu, 05 Nov 2026 12:00:14 GMT",
+    "raw_summary": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
+    "category": "model_apis"
+  },
+  "huggingface": {
+    "source_id": "huggingface",
+    "source_name": "Hugging Face",
+    "item_id": "https://huggingface.co/blog/video-trainium3",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "published": "Fri, 27 Nov 2026 00:00:00 GMT",
+    "raw_summary": "",
+    "category": "model_apis"
+  }
+}
